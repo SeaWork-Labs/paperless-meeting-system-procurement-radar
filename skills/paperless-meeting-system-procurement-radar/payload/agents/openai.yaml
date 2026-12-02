@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "无纸化会议系统招投标商机雷达"
+display_name_en: "Paperless Meeting System Opportunity Radar"
+short_description: "发现无纸化会议系统商机并核验软件、终端、集成与实施范围"
+description: "查询无纸化会议平台、升降终端、电子桌牌及功能模块公告；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $paperless-meeting-system-procurement-radar 查找无纸化会议系统招投标线索，并按公告核验软件功能、终端配置、集成边界和采购阶段。"
+examples_zh:
+  - "查全国近30天无纸化会议系统采购公告，先看第1页。"
+  - "查江苏无纸化会议项目，区分软件平台、升降式终端和音视频集成。"
+  - "分析近6个月无纸化会议系统招投标公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide paperless meeting system procurement notices from the past 30 days, starting with page one."
+  - "Find paperless meeting projects in Jiangsu, distinguishing software platforms, lift terminals and audiovisual integration."
+  - "Analyze the regional distribution of paperless meeting system tender notices over six months, stating sample limits."
+interface:
+  display_name: "无纸化会议系统招投标商机雷达"
+  short_description: "发现无纸化会议系统商机并核验软件、终端、集成与实施范围"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $paperless-meeting-system-procurement-radar 查找并核验无纸化会议系统招投标商机。"
